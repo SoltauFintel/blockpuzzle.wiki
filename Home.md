@@ -1,5 +1,5 @@
 # German / English
 
-- Spielstein = game piece
-- Spielfeld = playing field
+- Spielstein (old name: Teil) = game piece
+- Spielfeld (old name: Quadrat) = playing field
 - Drehmodus = Rotation mode (Turning mode?)
