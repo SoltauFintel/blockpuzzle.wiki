@@ -2,5 +2,5 @@
 
 - Spielstein (old name: Teil) = game piece
 - Spielfeld (old name: Quadrat) = playing field
-- Drehmodus = Rotation mode (Turning mode?)
-- Punkte = Score
+- Drehmodus = Rotating mode (not: turning mode, rotation mode)
+- Punkte = Score (not: points)
